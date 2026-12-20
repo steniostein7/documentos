@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://documentos.professormg.com.br/sitemap.xml
