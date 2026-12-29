@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /*.pdf$
+Disallow: /*.apk$
 Sitemap: https://documentos.professormg.com.br/sitemap.xml
